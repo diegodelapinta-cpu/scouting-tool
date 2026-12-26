@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Corte, vídeo de baloncesto</title>
+<meta name="claude:search" content="Herramienta para analizar partidos de baloncesto en vídeo, parecida a Hudl. Se corta el partido en posesiones con el teclado, se etiquetan, se filtran, se guardan en listas y se consultan tendencias y un playbook animado. Pista de madera, azul y naranja.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#video"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14"/><path d="M4 25 28 7M16 2v11M16 19v11"/></svg>Corte</a>
+  <nav aria-label="Secciones"><a href="#video">Vídeo</a><a href="#listas">Listas</a><a href="#tendencias">Tendencias</a><a href="#playbook">Playbook</a></nav>
+  <button id="btn-data" class="ghost">Copia de datos</button>
+</header>
+<main id="main"></main>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="court.js"></script>
+<script src="player.js"></script>
+<script src="app.js"></script>
+<script src="views.js"></script>
+</body>
+</html>
